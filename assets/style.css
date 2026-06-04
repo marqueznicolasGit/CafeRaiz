@@ -1,0 +1,24 @@
+:root{
+    --color-primary: rgb(139, 91, 1);
+    --color-secondary: rgb(250, 207, 127);
+    --color-acent: rgb(248, 238, 209);
+    --color-fondo: rgb(255, 209, 5);
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: var(--fuente);
+    font-size: 16px;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+    line-height: 1.7;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cafe Raiz</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="header">
+            <div class="header_Logo">
+                <span class="header_icon">==</span>
+                <span class="header_nombre">Cafe Raiz</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="menu.html">Menú</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section class="hero">
+            <div class="hero_cont" id="inicio">
+                <h1 class="hero_titulo">Cafe Raiz</h1>
+                <p class="hero_subtitulo">Granos seleccionados de origen, 
+                    tostados con cuidado artesanal.</p>
+                <a href="#Menu" class="btn-cta">Ver nuestro menu</a>
+                <a href="#Contacto" class="btn-cta">Ver nuestro menu</a>
+            </div>
+
+        </section>
+        <!--Menu-->
+        <section class="Menu" id="menu">
+            <div class="contenedor">
+                <h2 class="cont_Titulo">Nuestro menu</h2>
+                <p>Preparaciones para todos</p>
+                <div class="menu_grid">
+                    <article class="tarjeta">
+                        <div class="tarjeta_icono">:=</div>
+                        <h3 class="tarjeta_titulo">Espresso</h3>
+                        <p class="tarjeta_descripcion">Concentrado intenso. base para todads nuestras preparaciones</p>
+                        <span class="tarjeta_precio">1800</span>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="tarjeta_icono">:#</div>
+                        <h3 class="tarjeta_titulo">Cappuccino</h3>
+                        <p class="tarjeta_descripcion">Concentrado intenso. base para todads nuestras preparaciones</p>
+                        <span class="tarjeta_precio">2000</span>
+                    </article>
+
+                    <article class="tarjeta">
+                        <div class="tarjeta_icono">:$</div>
+                        <h3 class="tarjeta_titulo">Matcha Latte</h3>
+                        <p class="tarjeta_descripcion">Concentrado intenso. base para todads nuestras preparaciones</p>
+                        <span class="tarjeta_precio">2200</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!--Nosotros-->
+        <section class="Nosotros" id="nosotros">
+            <div class="cont_nosotros">
+                <div class="nosotros_texto">
+                    <h2 class="seccion__titulo">Sobre Nosotros</h2>
+                    <p>Cafe origen nacio en 2018 con una idea simple.</p>
+                    <p>Nuestro equipo de baristas esta certificado por la Specialty coffe</p>
+                </div>
+            </div>
+            <h1>Nosotros</h1>
+        </section>
+
+        <!--Contacto-->
+        <section class="Contacto" id="contacto">
+            <h1>Contacto</h1>
+            <div class="contenedor">
+                <h2 class="seccion__titulo">Contáctanos</h2>
+                <p class="seccion__subtitulo">¿Tienes alguna pregunta o quieres hacer un 7 / 24
+                Guía Práctica Para Construir Un Sitio Web pedido especial?</p>
+                <form class="formulario">
+
+                    <div class="formulario__grupo">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej: María González" required>
+                    </div>
+                    <div class="formulario__grupo">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+                    </div>
+                    <div class="formulario__grupo">
+                        <label for="asunto">Asunto</label>
+                        <select id="asunto" name="asunto">
+                            <option value="">-- Selecciona Asunto --</option>
+                            <option value="pedido">Pedido especial</option>
+                            <option value="evento">Evento o catering</option>
+                            <option value="franquicia">Franquicia</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="formulario__grupo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí...">
+                        </textarea>
+                    </div>
+                    <button type="submit" class="boton boton--primario">
+                        Enviar mensaje
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <div class="cont_footer">
+                <div class="footer_marca">
+                    <span class="header_icon">==</span>
+                    <span class="header_nombre">Cafe Raiz</span>
+                    <p>el cafe que despierta tu dia</p>
+                </div>
+                <div class="footer_links">
+                    <h4>Navegacion</h4>
+                    <ul>
+                        <li><a href="menu.html">Menú</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Encuentranos</h4>
+                    <p>Av. Providencia 1234, Santiago</p>
+                    <p>+56 9 1234 5678</p>
+                    <p>hola@caferaiz.cl</p>
+                </div>
+                <div>
+                    <p>&copy; 2024 Cafe Raiz. Todos los derechos reservados.</p>
+                </div>
+
+            </div>
+        </footer>
+
+    </body>
+</html>
